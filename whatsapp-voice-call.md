@@ -6,6 +6,9 @@ FunXMPP - protocol for whatsapp
 https://chat-api.com/en/?lang=EN
 http://wa.me/<mobile>?text=hi - send msg
 https://github.com/signalapp/libsignal-protocol-java - some hack
+bluestacks  -tool on pc
+https://www.voip-info.org/asterisk-jabber/- check person online status
+https://www.voip-info.org/asterisk-jabber/#PHPscriptforsendingjabbermessages
 <call from="xxxxxxxx@s.whatsapp.net" id="1437987262-168" t="1437987262">
 <reject call-id="1437987262-1" reason="unsupported-audio-caps">
 </reject>
